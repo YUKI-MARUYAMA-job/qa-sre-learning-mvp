@@ -3,6 +3,13 @@
   "build": {
     "dockerfile": "Dockerfile"
   },
+  "features": {
+    "ghcr.io/devcontainers/features/node:2.1.2": {
+      "version": "22.24.0",
+      "nodeGypDependencies": false,
+      "pnpmVersion": "none"
+    }
+  },
   "remoteUser": "node",
   "forwardPorts": [5173, 8787],
   "portsAttributes": {
